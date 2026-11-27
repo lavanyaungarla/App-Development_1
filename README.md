@@ -1,16 +1,22 @@
 # Android App Development Internship — Task 1
 
-A beginner-friendly onboarding and environment setup project covering the first nine days of an Android development internship. It includes a Kotlin sample app, a practical learning plan, setup instructions, and starter tutorials.
+A beginner-friendly onboarding and environment setup project with a small native Android welcome app built using Kotlin and XML layouts.
 
-> **Submission note:** Update the reflection prompts with your real experience. Do not claim that you attended a session or completed a setup step unless you actually did.
+## Welcome app
 
-## Project at a glance
+The app presents a clean welcome screen with the text **“Welcome to Android Development”** and a **Get Started** button. Tapping the button displays the toast **“Your Android journey starts here!”**.
 
-- **Sample app:** `WelcomeApp`, a small native Android app built with Kotlin and XML layouts.
-- **Topics:** Android Studio, JDK, Gradle, Git/GitHub, Activities, Fragments, and layouts.
-- **Suggested tools:** Android Studio, JDK 17, Android SDK Platform 35, and the Android Gradle Plugin / Kotlin Gradle Plugin versions declared in the build files.
+### Run the app
 
-## Repository structure
+1. Open this repository root in Android Studio.
+2. Use JDK 17 for Gradle and install Android SDK Platform 35 through SDK Manager if prompted.
+3. Wait for Gradle sync to finish.
+4. Start an emulator from Device Manager or connect an Android device with USB debugging enabled.
+5. Select the `app` run configuration and press **Run ▶**.
+
+The app entry point is `app/src/main/java/com/example/welcomeapp/MainActivity.kt`. The screen layout is `app/src/main/res/layout/activity_main.xml`; editable UI text is stored in `app/src/main/res/values/strings.xml`.
+
+## Project structure
 
 ```text
 .
@@ -27,94 +33,41 @@ A beginner-friendly onboarding and environment setup project covering the first 
 │   ├── linkedin-post.md
 │   ├── screenshots/README.md
 │   └── tutorials/README.md
-├── .gitignore
 ├── build.gradle.kts
 ├── gradle.properties
-├── README.md
 └── settings.gradle.kts
-```
-
-## Getting started
-
-### Prerequisites
-
-1. Install the latest stable Android Studio from the [official Android Developers site](https://developer.android.com/studio).
-2. In Android Studio's SDK Manager, install **Android SDK Platform 35** and a current Android SDK Build-Tools version.
-3. Install or select **JDK 17**. Android Studio's bundled JBR is suitable; set Gradle JDK to JDK 17 in Settings/Preferences → Build, Execution, Deployment → Build Tools → Gradle.
-4. Install Git and configure your identity:
-
-   ```bash
-   git --version
-   git config --global user.name "Your Name"
-   git config --global user.email "you@example.com"
-   ```
-
-### Open and run
-
-1. Clone this repository, or use **File → New → Project from Version Control** in Android Studio.
-2. Open the repository root (the folder containing `settings.gradle.kts`).
-3. Allow Android Studio to sync Gradle and install any prompted SDK components.
-4. Create an emulator in **Device Manager**, or connect an Android device with USB debugging enabled.
-5. Select the `app` run configuration and press **Run ▶**.
-
-The first sync needs an internet connection to download Gradle plugins. If sync reports a missing SDK, install the platform/build tools requested by the error in SDK Manager. If the project is opened in an IDE that requires a Gradle wrapper, use Android Studio's Gradle tooling to generate one, or install a compatible Gradle 8.9 distribution for the declared Android Gradle Plugin 8.7.3.
-
-### Build from a terminal (optional)
-
-With Gradle 8.9 and JDK 17 installed, run from the project root:
-
-```bash
-gradle :app:assembleDebug
-gradle :app:installDebug
 ```
 
 ## Nine-day onboarding plan
 
-| Days | Focus | Evidence / outcome |
+| Days | Focus | Outcome |
 |---|---|---|
-| 1–2 | Company orientation, culture, team and mentor introductions, internship goals | Notes on team processes, communication channels, expectations and personal goals |
-| 3–5 | Android Studio, JDK/Kotlin, Gradle, Git and GitHub | A working IDE, SDK, version-control identity and first project sync |
-| 6–9 | Android fundamentals: Activities, Fragments, layouts and tutorials | Run this sample app, explain its Activity/layout relationship, and complete tutorial exercises |
+| 1–2 | Company orientation, team and mentor introductions, internship goals | Understand team context, expectations, and support channels |
+| 3–5 | Android Studio, Kotlin/Java, Gradle, Git and GitHub | Configure tools and open/sync the starter project |
+| 6–9 | Activities, Fragments, layouts, and tutorials | Understand the screen/activity relationship and practice Android fundamentals |
 
-See [the day-by-day checklist](docs/days-1-9.md) for activities, learning outcomes, and reflection prompts.
+Use [the day-by-day checklist](docs/days-1-9.md) to record your own progress. Keep notes truthful and do not include confidential company information.
 
 ## Beginner tutorials
 
-Start with [the tutorial guide](docs/tutorials/README.md):
-
-1. Explore the project and run the app.
-2. Change a string resource and observe the UI update.
-3. Add a button click interaction.
-4. Learn the Activity lifecycle and understand when Fragments are useful.
-5. Practice a small Git commit and review the diff.
+Follow [the tutorials](docs/tutorials/README.md) to explore the project, edit string resources, understand the button click and Toast, read about the Activity lifecycle and Fragments, and practice Git.
 
 ## Screenshots
 
-The repository reserves a place for genuine emulator/device screenshots. See [docs/screenshots/README.md](docs/screenshots/README.md) for capture and naming instructions. Add images there after running the app; no screenshots are fabricated or included by default.
+Add a genuine screenshot captured from your emulator or device to `docs/screenshots/`. See [screenshot guidance](docs/screenshots/README.md). No screenshot is included until the app has been run locally.
 
 ## Learning outcomes
 
-By the end of this task, a beginner should be able to:
-
-- Open and sync a small Android project in Android Studio.
-- Describe the purpose of the JDK, Kotlin, Gradle, Android SDK, and Git.
-- Identify the app entry point in `AndroidManifest.xml`.
-- Explain how `MainActivity` loads and updates an XML layout.
-- Describe what an Activity does and when a Fragment may be appropriate.
-- Make a small change, build the app, and commit it with Git.
+- Open and sync a Kotlin Android project in Android Studio.
+- Identify the launcher Activity and its XML layout.
+- Connect a Kotlin click listener to a button and display a Toast.
+- Locate UI text in Android string resources.
+- Describe Activities, Fragments, layouts, Gradle, and basic Git workflow.
 
 ## Internship submission checklist
 
-- [ ] Replace reflection prompts with truthful personal notes.
-- [ ] Open the project and run `WelcomeApp` on an emulator or device.
-- [ ] Add your own screenshots under `docs/screenshots/`.
-- [ ] Review and personalize the [LinkedIn post draft](docs/linkedin-post.md).
-- [ ] Commit your final changes and verify the repository is accessible to your mentor.
-
-## LinkedIn post
-
-A customizable draft is in [docs/linkedin-post.md](docs/linkedin-post.md). Personalize it before publishing and avoid sharing confidential company information.
-
-## License
-
-This educational starter project is provided for internship learning and demonstration. Add the license required by your organization or course if applicable.
+- [ ] Run the app on an emulator or device and test **Get Started**.
+- [ ] Record real onboarding and setup notes in `docs/days-1-9.md`.
+- [ ] Add your own screenshot under `docs/screenshots/`.
+- [ ] Personalize the [LinkedIn post draft](docs/linkedin-post.md) before publishing.
+- [ ] Commit your final changes and verify repository access with your mentor.
