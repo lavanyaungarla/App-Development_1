@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Welcome App</string>
+    <string name="welcome_title">Welcome to Android!</string>
+    <string name="welcome_message">Your Android development journey starts here.</string>
+    <string name="progress_button">Record a learning step</string>
+    <string name="progress_message">Great work! You recorded %1$d learning step(s).</string>
+</resources>
